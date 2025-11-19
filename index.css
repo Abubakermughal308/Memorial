@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+.favourite-input {
+  border: 1px solid rgba(166, 166, 166, 0.36);
+  padding: 6px 12px;
+  font-size: 14px;
+}
+.input-heading {
+  border: 1px dashed rgba(166, 166, 166, 0.36);
+  
+ 
+}
+.timeline-inputs {
+    border: 1px dashed rgba(166, 166, 166, .36);
+    padding: 5px 10px;
+}
+
+
+.sideBar-enter {
+  animation: sideBarEnter 0.3s linear forwards;
+}
+.drawer {
+  animation: drawer 0.2s linear forwards;
+}
+
+@keyframes sideBarEnter {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 0;
+  }
+}
+@keyframes drawer {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0%);
+    opacity: 1;
+  }
+}
+.popUp-screen {
+  animation: popUp 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+  animation-fill-mode: both;
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+}
+
+@keyframes popUp {
+  0% {
+    opacity: 0;
+    width: 0;
+    transform: scale(0.2);
+  }
+  33% {
+    opacity: 0.33;
+    width: 250px;
+    transform: scale(0.7);
+  }
+  66% {
+    opacity: 0.66;
+    width: 550px;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    width: 800px;
+    transform: scale(1);
+  }
+}
+
